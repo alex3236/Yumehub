@@ -1,3 +1,4 @@
+# Build a debug APK on every branch push.
 name: Android CI
 
 on:

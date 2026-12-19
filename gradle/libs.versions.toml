@@ -1,6 +1,6 @@
 [versions]
-agp = "9.4.1"
-aaptProto = "9.4.1-15978811"
+agp = "9.6.0-alpha09"
+aaptProto = "9.6.0-alpha09-16953823"
 protobuf = "4.36.2"
 kotlin = "2.4.21"
 ktfmt = "0.65.1"
@@ -8,7 +8,7 @@ ktfmt = "0.65.1"
 androidMinSdk = "33"
 androidCompileSdk = "37"
 androidCompileSdkMinor = "2"
-androidNdk = "27.1.12297006"
+androidNdk = "30.0.16248370"
 
 coreKtx = "1.19.1"
 coreSplashscreen = "1.2.0"
